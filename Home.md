@@ -1,0 +1,12 @@
+# Welcome to the `sphinxcontrib-matlabdomain` wiki!
+
+The goal of this extension is to make it as easy as possible to create high-quality documentation using Sphinx for MATLAB projects.
+The major contribution of this extension is the ability to parse MATLAB source files and automatically put "docstrings" into Sphinx docs, and in the end typically make HTML or PDF documents.
+
+The user should be able to make as few changes as possible in the MATLAB help text to accommodate Sphinx. Currently, a feature missing is the auto-linking of *See Also* lists. There you have to use reStructuredText style links: `` :class`package.ClassName` ``.
+
+## Plans
+
+* Auto-linking of "See Also" lists. (Also compatible with Napoleon).
+* Make new documentation site: github.io, read-the-docs, ?
+* Auto-summary feature akin to https://www.sphinx-doc.org/en/master/usage/extensions/autosummary.html
