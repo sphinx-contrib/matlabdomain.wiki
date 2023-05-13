@@ -8,6 +8,6 @@ The user should be able to make as few changes as possible in the MATLAB help te
 ## Plans
 
 * Auto-linking of "See Also" lists. (Also compatible with Napoleon).
-
+* Revisit domain class to have it work with in-class reference #184.
 * Make new documentation site: github.io, read-the-docs, ?
 * Auto-summary feature akin to https://www.sphinx-doc.org/en/master/usage/extensions/autosummary.html
